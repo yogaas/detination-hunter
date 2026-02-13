@@ -1,0 +1,7 @@
+{
+  "name": "NusantaraGo",
+  "description": "A modern community-based platform for discovering Indonesia's tourism and culinary gems. Features user reviews, bookmarking, and trending destinations.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
